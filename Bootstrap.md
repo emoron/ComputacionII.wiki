@@ -8,4 +8,4 @@ En diseño de software es común reutilizar software para acelerar el proceso de
  * Requieres descargar de  [Bootstrap](http://getbootstrap.com/) y descomprimirlo en la carpeta de nuestro proyecto.
  * Corregir en el archivo index.html la ruta de nuestra carpeta bootstrap.
 
-Si utilizaste la [plantilla](recursos/plantilla.html) en la línea que se muestra a continuación corregir el nombre del directorio.
+Si utilizaste la [plantilla](recursos/gridBootstrap.zip) en la línea que se muestra a continuación corregir el nombre del directorio.
